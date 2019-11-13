@@ -1,13 +1,5 @@
-### Current resume
-
-Please find my latest resume [here](rsrc/resume.pdf).
-
-### Building an Erlang Web Application From Scratch
- * [[Overview | Erlang Web App Overview]]
- * [[1 - Project setup, housekeeping | Erlang Web App 2017-04-18]]
- * [[2 - More housekeeping | Erlang Web App 2017-04-19]]
- * [[3 - Adding entities | Erlang Web App 2017-04-20]]
- * [[4 - Mnesia  | Erlang Web App 2017-04-24]]
+### RabbitMQ
+* [[Clarifications for ["Kafka vs RabbitMQ"](https://itnext.io/kafka-vs-rabbitmq-f5abc02e3912)|Clarifications for Kafka vs RabbitMQ]]
 
 ### Partitions - A Thing Of The Past Series
  * [[Part 1|Partitions A Thing Of The Past 1]]
