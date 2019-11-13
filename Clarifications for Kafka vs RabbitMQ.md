@@ -1,10 +1,6 @@
 <!-- vim:fo=tq:tw=144:syntax=off:sw=2:ts=2:
 -->
 
-# Clarifications for "Kafka vs RabbitMQ"
-
-## Introduction
-
 I currently work as a member of Team RabbitMQ. We're responsible for all things RabbitMQ:
 
 * Core Engineering
@@ -23,7 +19,7 @@ page will address several incorrect statements made about RabbitMQ.
 > Both solutions are highly available, but Kafka took that a step further...
 
 RabbitMQ has provided [clustering][rabbitmq-clustering] and [highly available queues][rabbitmq-ha-queues] for several major versions. Version
-3.8.0 shipped with ["Quorum Queues"][] which use the Raft consensus algorithm to provide data replication with higher performance than "classic"
+3.8.0 shipped with ["Quorum Queues"][rabbitmq-quorum-queues] which use the Raft consensus algorithm to provide data replication with higher performance than "classic"
 HA queues. Using a separate service like Zookeeper (known to be difficult to manage) is not an advantage, and the Kafka team recognizes this as
 they are working to remove Zookeeper as a dependency.
 
